@@ -14,7 +14,7 @@
 
 ### Unified System Feed & Dashboard
 <!-- Replace this placeholder URL with your real cropped screenshot once uploaded to GitHub -->
-![DevBlog System Console](https://raw.githubusercontent.com/yourusername/devblog/main/assets/screenshots/dashboard-preview.png)
+![DevBlog System Console](dev.png)
 
 ### 🎥 Architectural Walkthrough
 > **Watch the system lifecycle in action:** Click the terminal preview below to see dynamic AJAX filtering, real-time query searching, and bookmark actions executing instantly.
